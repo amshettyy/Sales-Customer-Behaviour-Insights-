@@ -1,0 +1,15 @@
+loyalty_tier,payment_method,orders
+Bronze,Credit Card,116
+Bronze,Bank Transfer,70
+Bronze,Paypal,62
+Gold,Credit Card,315
+Gold,Paypal,169
+Gold,Bank Transfer,153
+Nan,Credit Card,3
+Nan,Paypal,2
+Silver,Credit Card,129
+Silver,Bank Transfer,72
+Silver,Paypal,71
+Sllver,Credit Card,4
+,Credit Card,5
+,Bank Transfer,2
